@@ -18,6 +18,8 @@
 
         if (tab === 'categories') {
           window.fetchCategories?.();
+        } else if (tab === 'analytics') {
+          window.fetchAnalytics?.();
         } else if (tab === 'pending') {
           window.fetchPendingConfigs?.();
         }
